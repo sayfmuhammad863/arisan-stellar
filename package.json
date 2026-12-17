@@ -1,0 +1,15 @@
+{
+  "name": "arisan-stellar",
+  "version": "1.0.0",
+  "description": "Arisan escrow rules for Stellar testnet (Stellar Hacks: Full Orbit)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}

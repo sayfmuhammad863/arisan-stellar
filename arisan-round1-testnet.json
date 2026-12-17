@@ -1,0 +1,27 @@
+{
+  "network": "Stellar Testnet",
+  "accounts": {
+    "escrow": "GALI45HPDL377QZ3OWLAL5VQAEGV6MJBITH4M3JWJ3CG67DZXRYFMW23",
+    "memberA": "GDQAN66WXSNZ3XTN3LTMH6PZHI55PUAEFV4TODOR2XHL4KEWQ74W3N44",
+    "memberB": "GBZXPQV36SEPE3R7RNFUE4PXMZ7ETDFYRLCMENENRMYH6CXW2YWGXINW"
+  },
+  "funding": {
+    "escrow": "already-funded",
+    "memberA": "already-funded",
+    "memberB": "already-funded"
+  },
+  "round1": {
+    "contribution": "100 XLM testnet per anggota",
+    "memberATx": "cda0cb43ab70464abf1dea75a5e1ab49e64180fe90f47de38d97cfacb60c5850",
+    "memberBTx": "2f55e6602818fbd37df25b0997fe9e227fc6d5f5602a2445bdfdafd33c9eea21",
+    "pot": "200 XLM testnet",
+    "winner": "memberA",
+    "payoutTx": "ad03e8d7ef55ec353b98f5ed2048ee21a8407706f335617ae1ac055653455e0d"
+  },
+  "finalBalances": {
+    "escrow": "9999.9999900",
+    "memberA": "10099.9999900",
+    "memberB": "9899.9999900"
+  },
+  "updatedAt": "2026-12-17T03:04:44.421Z"
+}
